@@ -4,6 +4,8 @@ Applicazione web **single-file** (HTML5, CSS3, Vanilla JavaScript) progettata pe
 
 Funziona direttamente nel browser sia su **Desktop** (layout a console con sidebar fissa e griglia bento) che su **Smartphone** (interfaccia responsive ottimizzata per l'inserimento rapido).
 
+**Provalo subito online:** <https://michelecampofredano.github.io/PocketLedgerDB/> <br>
+
 ---
 
 ## Caratteristiche Principali
