@@ -90,4 +90,14 @@ Puoi ospitare l'interfaccia gratuitamente su GitHub Pages per raggiungerla comod
 
 ## Licenza
 
-Questo progetto è distribuito sotto licenza **MIT**. Sei libero di modificarlo, personalizzarlo e adattarlo alle tue esigenze.
+Questo progetto è distribuito sotto licenza **Michele C.**. Sei libero di modificarlo, personalizzarlo e adattarlo alle tue esigenze.
+
+## 👤 Autore e Repository
+
+**Ideato e sviluppato da:** Michele C.
+
+**Repository GitHub:** <https://github.com/michelecampofredano/PocketLedgerDB>
+
+**Demo Live:** <https://michelecampofredano.github.io/PocketLedgerDB/>
+
+**Portfolio dell'autore:** <https://michelecampofredano.github.io/michele.campofredano/>
