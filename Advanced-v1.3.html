@@ -1254,6 +1254,26 @@
     </div>
   </div>
 
+  <!-- Modale Info Progetto -->
+  <div id="infoModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px;">
+        <h3 style="margin:0; font-size:1.05rem;">Informazioni</h3>
+        <button type="button" id="infoCloseTopBtn" style="border:none; background:transparent; color:var(--text-muted); font-weight:700; font-size:1rem; padding:2px 6px;" aria-label="Chiudi">✕</button>
+      </div>
+      <p style="margin:0 0 10px 0; font-size:0.9rem; font-weight:600; color:var(--text-main);">
+        Applicazione creata e sviluppata da Michele C.
+      </p>
+      <p style="margin:0 0 18px 0; font-size:0.85rem; color:var(--text-muted); line-height:1.5; overflow-wrap:anywhere;">
+        Visita il la pagina github ufficiale del progetto:
+        <a href="https://github.com/michelecampofredano/PocketLedgerDB" target="_blank" rel="noopener noreferrer" style="color:var(--accent); font-weight:600; text-decoration:underline;">https://github.com/michelecampofredano/PocketLedgerDB</a>
+      </p>
+      <div style="display:flex; justify-content:flex-end;">
+        <button type="button" id="infoCloseBtn" class="btn btn-primary">Chiudi</button>
+      </div>
+    </div>
+  </div>
+
   <div class="app-outer">
     <div class="app-shell">
 
@@ -1935,6 +1955,17 @@
             <input type="file" id="attachDbInput" accept=".db,.sqlite,.sqlite3" class="hidden">
           </div>
         </section>
+
+        <!-- Pulsante Info in fondo alla pagina -->
+        <footer style="margin-top:auto; padding-top:8px; display:flex; justify-content:center;">
+          <button type="button" id="openInfoBtn" class="pill-btn" title="Informazioni sul progetto">
+            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="color:var(--accent);">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 11v5m0-8h.01"></path>
+            </svg>
+            <span>Info</span>
+          </button>
+        </footer>
 
       </main>
     </div>
@@ -3704,6 +3735,22 @@ ORDER BY m.dataISO DESC;`;
           $('confirmProceedBtn').addEventListener('click', async () => {
             if (modalConfirmAction) await modalConfirmAction();
             closeConfirm();
+          });
+
+          // Modale Info
+          $('openInfoBtn').addEventListener('click', () => {
+            $('infoModal').classList.remove('hidden');
+          });
+          $('infoCloseBtn').addEventListener('click', () => {
+            $('infoModal').classList.add('hidden');
+          });
+          $('infoCloseTopBtn').addEventListener('click', () => {
+            $('infoModal').classList.add('hidden');
+          });
+          $('infoModal').addEventListener('click', (e) => {
+            if (e.target === $('infoModal')) {
+              $('infoModal').classList.add('hidden');
+            }
           });
 
           // Banner e pulsanti DB
