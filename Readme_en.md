@@ -99,7 +99,7 @@ You can host the interface for free on GitHub Pages to access it conveniently fr
 
 ## License
 
-This project is distributed under the **Michele C.** license. You are free to modify, customize, and adapt it to your needs.
+This project is distributed under the MIT license and created by **Michele C.**. You are free to modify, customize, and adapt it to your needs.
 
 ## 👤 Author & Repository
 
