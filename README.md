@@ -1,3 +1,7 @@
+<a href="https://github.com/michelecampofredano/michele.campofredano/blob/main/README.en.md">
+  <img src="https://img.shields.io/badge/LANG-EN-orange" alt="Read in English">
+</a>
+
 # Finanze Personali — Dashboard & Database SQLite Locale
 
 Applicazione web **single-file** (HTML5, CSS3, Vanilla JavaScript) progettata per tracciare, analizzare e gestire le proprie finanze personali in modo completamente **locale e privato**, senza bisogno di server backend, account cloud o installazioni.
