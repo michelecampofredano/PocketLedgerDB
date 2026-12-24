@@ -1,4 +1,4 @@
-<a href="https://github.com/michelecampofredano/PocketLedgerDB/blob/main/README.md">
+<a href="https://github.com/michelecampofredano/PocketLedgerDB/tree/main">
   <img src="https://img.shields.io/badge/LANG-IT-87CEEB" alt="Leggi in Italiano">
 </a>
 
