@@ -1,4 +1,4 @@
-<a href="https://github.com/michelecampofredano/michele.campofredano/blob/main/README.en.md">
+<a href="https://github.com/michelecampofredano/PocketLedgerDB/blob/main/Readme_en.md">
   <img src="https://img.shields.io/badge/LANG-EN-orange" alt="Read in English">
 </a>
 
