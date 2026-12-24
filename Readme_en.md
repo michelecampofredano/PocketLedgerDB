@@ -1,3 +1,7 @@
+<a href="https://github.com/michelecampofredano/PocketLedgerDB/blob/main/README.md">
+  <img src="https://img.shields.io/badge/LANG-IT-87CEEB" alt="Leggi in Italiano">
+</a>
+
 # Personal Finance — Local SQLite Dashboard & Database
 
 A **single-file** web application (HTML5, CSS3, Vanilla JavaScript) designed to track, analyze, and manage your personal finances completely **locally and privately**, with no backend servers, cloud accounts, or installations required.
